@@ -181,6 +181,3 @@ or maximum operating frequency measurements.
 
 Velukuchi Sharan Dhanvanthry Sharma
 
-B.Tech Electrical and Electronics Engineering
-
-Manipal Institute of Technology
